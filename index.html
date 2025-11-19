@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo Salud - Centro Vitalis</title>
+    <style>
+        /* --- ESTILOS CLÍNICOS (AZUL PROFESIONAL) --- */
+        :root {
+            --color-principal: #264653;
+            --color-acento: #2a9d8f;
+            --color-fondo: #f8f9fa;
+            --texto-oscuro: #2b2d42;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            color: var(--texto-oscuro);
+            background-color: #fff;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--color-principal) 0%, #1d3557 100%);
+            height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        h1 { font-size: 3.5rem; margin-bottom: 0; font-weight: 700; letter-spacing: -1px; }
+        .subtitulo-hero { font-size: 1.5rem; margin-top: 10px; margin-bottom: 40px; font-weight: 300; opacity: 0.9; }
+
+        .btn-cta {
+            background-color: var(--color-acento);
+            color: white;
+            padding: 16px 40px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+        .btn-cta:hover { background-color: #21867a; transform: translateY(-2px); }
+
+        section { padding: 80px 20px; max-width: 1000px; margin: 0 auto; text-align: center; }
+        .bg-gris { background-color: var(--color-fondo); }
+
+        h3 { color: var(--color-principal); margin-bottom: 10px; font-size: 2.2rem; font-weight: 700;}
+        p.bajada { max-width: 700px; margin: 0 auto 50px; color: #666; }
+
+        .logo-placeholder {
+            width: 100px;
+            height: 100px;
+            background: white;
+            color: var(--color-principal);
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            font-weight: 900;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        .servicios-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+        .servicio-card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+            border-bottom: 4px solid var(--color-acento);
+            transition: transform 0.3s;
+        }
+        .servicio-card:hover { transform: translateY(-5px); }
+        .icon-servicio { font-size: 2.5rem; margin-bottom: 15px; display: block; }
+
+        .equipo-preview { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+        .miembro { width: 150px; text-align: center; }
+        .avatar-miembro {
+            width: 100px; height: 100px; border-radius: 50%;
+            background-color: #ddd; margin: 0 auto 10px; background-size: cover;
+        }
+
+        footer {
+            background-color: var(--color-principal);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+        
+        .whatsapp-float {
+            position: fixed; bottom: 25px; right: 25px;
+            background-color: #25d366; color: white;
+            width: 65px; height: 65px; border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 35px; box-shadow: 2px 2px 15px rgba(0,0,0,0.3);
+            text-decoration: none; z-index: 100;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-placeholder">V</div>
+        <h1>VITALIS</h1>
+        <p class="subtitulo-hero">Centro de Salud Integral</p>
+        <a href="#" class="btn-cta">Agendar Turno</a>
+    </header>
+
+    <section>
+        <h3>Especialidades Médicas</h3>
+        <p class="bajada">Un enfoque interdisciplinario para el cuidado de su salud y bienestar familiar.</p>
+        
+        <div class="servicios-grid">
+            <div class="servicio-card">
+                <span class="icon-servicio">🧠</span>
+                <h4>Salud Mental</h4>
+                <p>Psicología y Psiquiatría con enfoque cognitivo-conductual.</p>
+            </div>
+            <div class="servicio-card">
+                <span class="icon-servicio">👶</span>
+                <h4>Pediatría y Familia</h4>
+                <p>Atención integral del niño y orientación para padres.</p>
+            </div>
+            <div class="servicio-card">
+                <span class="icon-servicio">🍏</span>
+                <h4>Nutrición Clínica</h4>
+                <p>Planes de alimentación saludable y control de peso.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-gris">
+        <h3>Nuestro Equipo</h3>
+        <p class="bajada">Profesionales matriculados trabajando en conjunto.</p>
+        
+        <div class="equipo-preview">
+            <div class="miembro">
+                <div class="avatar-miembro" style="background-image: url('https://ui-avatars.com/api/?name=Dra+A&background=2a9d8f&color=fff');"></div>
+                <small><strong>Dirección Médica</strong></small>
+            </div>
+            <div class="miembro">
+                <div class="avatar-miembro" style="background-image: url('https://ui-avatars.com/api/?name=Lic+B&background=264653&color=fff');"></div>
+                <small><strong>Psicología</strong></small>
+            </div>
+            <div class="miembro">
+                <div class="avatar-miembro" style="background-image: url('https://ui-avatars.com/api/?name=Lic+C&background=e9c46a&color=fff');"></div>
+                <small><strong>Kinesiología</strong></small>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacto">
+        <h3>Contacto</h3>
+        <p>Av. Principal 1234 - Córdoba</p>
+        <br>
+        <a href="#" class="btn-cta">Enviar Consulta</a>
+        <br><br>
+        <small style="opacity: 0.5;">© 2025 Diseño Web Salud - Demo Portfolio</small>
+    </footer>
+
+    <a href="#" class="whatsapp-float">W</a>
+
+</body>
+</html>
